@@ -1,0 +1,162 @@
+[2025-10-21 11:02:04]
+python src/disk_scheduler_cli.py sstf --requests 55,58,39,18,90 --head 50 --max-cyl 200
+Algorithm: sstf
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 55, 58, 39, 18, 90
+Service order: 55 -> 58 -> 39 -> 18 -> 90
+Total head movement: 120
+Average seek: 24.00
+------------------------------------------------------------
+[2025-10-21 11:02:21]
+python src/disk_scheduler_cli.py scan --requests 176,79,34,60,92,11,41,114 --head 50 --direction right --max-cyl 200
+Algorithm: scan
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 41 -> 34 -> 11
+Total head movement: 337
+Average seek: 42.12
+------------------------------------------------------------
+[2025-10-21 11:04:09]
+python src/disk_scheduler_cli.py fcfs --requests 55,58,39,18,90 --head 50 --max-cyl 200
+Algorithm: fcfs
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 55, 58, 39, 18, 90
+Service order: 55 -> 58 -> 39 -> 18 -> 90
+Total head movement: 120
+Average seek: 24.00
+------------------------------------------------------------
+[2025-10-21 11:07:02]
+python src/disk_scheduler_cli.py fcfs --requests 55,58,39,18,90 --head 50 --max-cyl 200
+Algorithm: fcfs
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 55, 58, 39, 18, 90
+Service order: 55 -> 58 -> 39 -> 18 -> 90
+Total head movement: 120
+Average seek: 24.00
+------------------------------------------------------------
+[2025-10-21 11:07:11]
+python src/disk_scheduler_cli.py sstf --requests "55 58 39 18 90" --head 50 --max-cyl 200
+Algorithm: sstf
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 55, 58, 39, 18, 90
+Service order: 55 -> 58 -> 39 -> 18 -> 90
+Total head movement: 120
+Average seek: 24.00
+------------------------------------------------------------
+[2025-10-21 11:07:20]
+python src/disk_scheduler_cli.py sjf --requests 55,58,39,18,90 --head 50 --max-cyl 200
+Algorithm: sjf
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 55, 58, 39, 18, 90
+Service order: 55 -> 58 -> 39 -> 18 -> 90
+Total head movement: 120
+Average seek: 24.00
+------------------------------------------------------------
+[2025-10-21 11:07:27]
+python src/disk_scheduler_cli.py scan --requests 176,79,34,60,92,11,41,114 --head 50 --direction right --max-cyl 200
+Algorithm: scan
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 41 -> 34 -> 11
+Total head movement: 337
+Average seek: 42.12
+------------------------------------------------------------
+[2025-10-21 11:07:34]
+python src/disk_scheduler_cli.py c-scan --requests 176,79,34,60,92,11,41,114 --head 50 --direction right --max-cyl 200
+Algorithm: c-scan
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 11 -> 34 -> 41
+Total head movement: 389
+Average seek: 48.62
+------------------------------------------------------------
+[2025-10-21 11:07:47]
+python src/disk_scheduler_cli.py look --requests 176,79,34,60,92,11,41,114 --head 50 --direction left --max-cyl 200
+Algorithm: look
+Head start: 50
+Direction: left
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 41 -> 34 -> 11 -> 60 -> 79 -> 92 -> 114 -> 176
+Total head movement: 204
+Average seek: 25.50
+------------------------------------------------------------
+[2025-10-21 11:07:53]
+python src/disk_scheduler_cli.py c-look --requests 176,79,34,60,92,11,41,114 --head 50 --direction left --max-cyl 200
+Algorithm: c-look
+Head start: 50
+Direction: left
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 41 -> 34 -> 11 -> 176 -> 114 -> 92 -> 79 -> 60
+Total head movement: 320
+Average seek: 40.00
+------------------------------------------------------------
+[2025-10-21 11:08:04]
+python src/disk_scheduler_cli.py all --requests 176,79,34,60,92,11,41,114 --head 50 --direction right --max-cyl 200
+BATCH RUN: all algorithms
+[fcfs]
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 176 -> 79 -> 34 -> 60 -> 92 -> 11 -> 41 -> 114
+Total head movement: 510
+Average seek: 63.75
+[sstf]
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 41 -> 34 -> 11 -> 60 -> 79 -> 92 -> 114 -> 176
+Total head movement: 204
+Average seek: 25.50
+[scan]
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 41 -> 34 -> 11
+Total head movement: 337
+Average seek: 42.12
+[c-scan]
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 11 -> 34 -> 41
+Total head movement: 389
+Average seek: 48.62
+[look]
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 41 -> 34 -> 11
+Total head movement: 291
+Average seek: 36.38
+[c-look]
+Head start: 50
+Direction: right
+Max cylinders: 200
+Requests: 176, 79, 34, 60, 92, 11, 41, 114
+Service order: 60 -> 79 -> 92 -> 114 -> 176 -> 11 -> 34 -> 41
+Total head movement: 321
+Average seek: 40.12
+------------------------------------------------------------
